@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="人教版三年级上下册口算游戏。答题收集阳光，种下植物，守住三波小僵尸！"><meta property="og:title" content="口算大战僵尸 · 三年级"><meta property="og:description" content="人教版三年级上下册口算游戏。答题收集阳光，种下植物，守住三波小僵尸！"><meta property="og:type" content="website"><meta property="og:image" content="https://benxuchn.github.io/math-garden/preview.png"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='86' font-size='83'%3E%F0%9F%8C%BB%3C/text%3E%3C/svg%3E"><title>口算大战僵尸 · 三年级</title><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="人教版三年级数学与 PEP 英语上下册练习游戏。答题收集阳光，种下植物，守住三波小僵尸！"><meta property="og:title" content="口算大战僵尸 · 三年级数学与英语数学与英语"><meta property="og:description" content="人教版三年级数学与 PEP 英语上下册练习游戏。答题收集阳光，种下植物，守住三波小僵尸！"><meta property="og:type" content="website"><meta property="og:image" content="https://benxuchn.github.io/math-garden/preview.png"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='86' font-size='83'%3E%F0%9F%8C%BB%3C/text%3E%3C/svg%3E"><title>口算大战僵尸 · 三年级数学与英语数学与英语</title><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#503019;font-weight:750;--edge:#644021;--cream:#fff9df;--green:#245333}
 body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;user-select:none;overflow-x:hidden;background:linear-gradient(#58ccfa,#b0f1ff 38%,#93d74b)}
 #land{position:fixed;inset:0;pointer-events:none}
@@ -181,6 +181,31 @@ footer>*,#earn{height:9cqw;font-size:3.04cqw}
 #logo i{top:.08em}
 #logo i:after{top:-.21em}
 @media(max-width:480px){#logo>*{-webkit-text-stroke:1.28cqw #224d2d}}
+
+#topic{gap:.65cqw}
+#topic .chooseText{color:#366830;font-size:.9em;border-right:1px solid #d3a35c;padding-right:.68em}
+#box .books h2{margin-bottom:12px}
+#box .books .row{margin:10px 0 14px;gap:10px}
+#box .books .row button{padding:7px 4px;font-size:16px;min-height:43px}
+#box .books .term{background:#fff9e5;box-shadow:none;min-height:36px;border:2px solid #dec392;font-size:15px}
+#box .books .term.on{background:#ffe19a!important;box-shadow:none!important;border-color:#ad672a!important;color:#62381d}
+#box .bookGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 14px}
+#box .bookGrid .opt{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;white-space:normal;line-height:1.24;padding:8px 2px;background:#fffef6;font-size:16px}
+#box .bookGrid .opt:first-child{grid-column:1/-1;flex-direction:row;gap:12px}
+#box .bookGrid small{font-size:13px}
+#box .bookGrid .on small{color:#315127}
+#box .bookGrid .current:after{content:' ✓'}
+#box .language{display:block;font-weight:800;color:#79502c;line-height:1.45;font-size:16px}
+#box .word{margin:9px auto 16px;overflow-wrap:anywhere}
+#box .sentence{font-size:clamp(21px,5vw,30px);margin-top:10px}
+#box .translation{display:block;color:#695136;font-size:17px;margin-top:6px}
+#box .english{grid-template-columns:repeat(2,minmax(0,1fr))}
+#box .english .answer{font-size:clamp(17px,4.65vw,26px);white-space:normal;line-height:1.22;overflow-wrap:anywhere;padding:7px 4px}
+#box .english .answer.wide{font-size:clamp(15px,4.2vw,22px)}
+#box .list .translation{font-size:14px}
+#box #change{white-space:normal}
+@media(max-width:480px){#box .bookGrid .opt{font-size:14px}#box .books .row button{font-size:14px}#box .language{font-size:15px}#box .bookGrid small{font-size:12px}}
+@media(max-height:530px){#box .word{font-size:25px;margin:3px 0}#box .sentence{font-size:21px}#box .translation{font-size:15px}#box .english .answer{font-size:20px}#box .books .row{margin:6px 0 9px}#box .books h2{font-size:21px;margin-bottom:5px}#box .books .row button{min-height:32px;padding:4px}#box .bookGrid .opt{padding:3px;font-size:14px;min-height:35px}#box .bookGrid{gap:7px;margin:6px 0 9px}#box .bookGrid small{font-size:12px}#box .books>small{font-size:12px}}
 </style></head><body>
 <div id="land"></div>
 <main>
@@ -320,6 +345,110 @@ for(const n of [...shuffle(wrong),...shuffle(deltas.flatMap(d=>[ans+d,ans-d])),a
 return {q,term,k,unit,hint,ans:format(ans),options:shuffle([...choices].map(format))}
 }
 
+// 人教 PEP（三年级起点）。每单元选择一组词汇，配套原创语境题。
+function unitData(title,name,vocabulary,examples){
+ const words=vocabulary.split(' ').map(pair=>pair.split('='))
+ const lines=examples.map(([sentence,meaning])=>{
+  const [ans]=sentence.match(/\[[^\]]+\]/)
+  return {sentence:sentence.replace(ans,'____'),meaning,word:ans.slice(1,-1)}
+ })
+ return {title,name,words,lines}
+}
+const pep=[
+[
+ unitData('交朋友','Making friends','name=名字 friend=朋友 ear=耳朵 eye=眼睛 hand=手 arm=胳膊 mouth=嘴 share=分享 smile=微笑 listen=听 help=帮助 say=说',[
+ ['My [name] is Max.','我的名字是马克斯。'],['Lily is my [friend].','莉莉是我的朋友。'],['Open your [mouth].','张开你的嘴。'],['We [share] our toys.','我们分享玩具。'],['I can [help] you.','我能帮助你。']
+ ]),
+ unitData('不同的家庭','Different families','mum=妈妈 dad=爸爸 brother=兄弟 sister=姐妹 baby=婴儿 family=家庭 grandma=奶奶或外婆 grandpa=爷爷或外公 uncle=叔叔或舅舅 aunt=姑姑或阿姨 big=大的 small=小的',[
+ ['This is my [mum].','这是我妈妈。'],['That is my [dad].','那是我爸爸。'],['I love my [family].','我爱我的家人。'],['My [sister] is six.','我妹妹六岁了。'],['My [brother] is ten.','我哥哥十岁了。']
+ ]),
+ unitData('动物朋友','Amazing animals','dog=狗 cat=猫 fish=鱼 bird=鸟 rabbit=兔子 fox=狐狸 panda=大熊猫 monkey=猴子 tiger=老虎 elephant=大象 lion=狮子 giraffe=长颈鹿',[
+ ['I see a [rabbit].','我看见一只兔子。'],['My [cat] is cute.','我的猫很可爱。'],['Look at the [panda]!','快看那只大熊猫！'],['The [giraffe] is tall.','长颈鹿很高。'],['It is an [elephant].','它是一头大象。']
+ ]),
+ unitData('身边的植物','Plants around us','apple=苹果 banana=香蕉 grape=葡萄 garden=花园 tree=树 flower=花 grass=草 plant=植物 sun=太阳 water=水 air=空气 farm=农场',[
+ ['I like this [apple].','我喜欢这个苹果。'],['We need [water].','我们需要水。'],['This is our [garden].','这是我们的花园。'],['Look at the [flower].','看这朵花。'],['The [tree] is big.','这棵树很大。']
+ ]),
+ unitData('多彩的世界','The colourful world','red=红色 yellow=黄色 green=绿色 blue=蓝色 brown=棕色 pink=粉色 orange=橙色 purple=紫色 white=白色 black=黑色 colour=颜色 draw=画画',[
+ ['The grass is [green].','草是绿色的。'],['The sky is [blue].','天空是蓝色的。'],['My bag is [purple].','我的包是紫色的。'],['What [colour] is it?','它是什么颜色的？'],['The duck is [yellow].','鸭子是黄色的。']
+ ]),
+ unitData('有用的数字','Useful numbers','one=一 two=二 three=三 four=四 five=五 six=六 seven=七 eight=八 nine=九 ten=十 cake=蛋糕 eat=吃',[
+ ['I am [eight] years old.','我八岁了。'],['I see [three] birds.','我看见三只鸟。'],['I have [two] hands.','我有两只手。'],['Here is your [cake].','这是你的蛋糕。'],['I have [five] apples.','我有五个苹果。']
+ ])
+],
+[
+ unitData('认识新朋友','Meeting new people','teacher=老师 student=学生 classmate=同班同学 neighbour=邻居 boy=男孩 girl=女孩 man=男人 woman=女人 China=中国 Canada=加拿大 today=今天 where=哪里',[
+ ['I am from [China].','我来自中国。'],['Mr Li is my [teacher].','李先生是我的老师。'],['She is a [student].','她是一名学生。'],['He is my [classmate].','他是我的同班同学。'],['We are from [Canada].','我们来自加拿大。']
+ ]),
+ unitData('表达自己','Expressing yourself','long=长的 short=短的 body=身体 leg=腿 tail=尾巴 face=脸 gift=礼物 picture=图画 card=卡片 sing=唱歌 dance=跳舞 song=歌曲',[
+ ['The cat has a long [tail].','猫有一条长尾巴。'],['I can [dance].','我会跳舞。'],['This [gift] is for you.','这份礼物送给你。'],['I like this [song].','我喜欢这首歌。'],['My pencil is [short].','我的铅笔很短。']
+ ]),
+ unitData('学得更好','Learning better','eraser=橡皮 ruler=尺子 pen=钢笔 pencil=铅笔 book=书 bag=包 paper=纸 computer=电脑 nose=鼻子 tongue=舌头 see=看见 hear=听见',[
+ ['May I use your [ruler]?','我可以用一下你的尺子吗？'],['I have an [eraser].','我有一块橡皮。'],['Open your [book].','打开你的书。'],['I can [hear] a bird.','我能听见鸟叫。'],['This is my [pencil].','这是我的铅笔。']
+ ]),
+ unitData('健康食物','Healthy food','breakfast=早餐 bread=面包 egg=鸡蛋 milk=牛奶 juice=果汁 rice=米饭 meat=肉 vegetable=蔬菜 plate=盘子 soup=汤 fruit=水果 candy=糖果',[
+ ['I like [milk].','我喜欢牛奶。'],['It is time for [breakfast].','该吃早餐了。'],['Some [rice], please.','请给我一些米饭。'],['The [soup] is hot.','汤很热。'],['I want an [egg].','我想要一个鸡蛋。']
+ ]),
+ unitData('旧玩具','Old toys','boat=小船 ball=球 doll=玩偶 car=小汽车 shelf=架子 box=盒子 cap=帽子 map=地图 home=家 on=在上面 in=在里面 under=在下面',[
+ ['The ball is [under] the box.','球在盒子下面。'],['The doll is [on] the shelf.','玩偶在架子上。'],['The car is [in] the box.','小汽车在盒子里。'],['This is my toy [boat].','这是我的玩具船。'],['I like that [doll].','我喜欢那个玩偶。']
+ ]),
+ unitData('生活中的数字','Numbers in life','eleven=十一 twelve=十二 thirteen=十三 fourteen=十四 fifteen=十五 sixteen=十六 seventeen=十七 eighteen=十八 nineteen=十九 twenty=二十 pay=付款 back=回来',[
+ ['I have [twelve] pencils.','我有十二支铅笔。'],['I see [fifteen] ducks.','我看见十五只鸭子。'],['We have [twenty] books.','我们有二十本书。'],['I have [eleven] balls.','我有十一个球。'],['We need [eighteen] eggs.','我们需要十八个鸡蛋。']
+ ])
+]]
+const courseNames=['数学','英语']
+const englishTopics=pep.map(units=>[['综合练习','全册混练'],...units.map((u,i)=>[u.title,'Unit '+(i+1)])])
+const catalog=(s,t)=>(s===1?englishTopics:topics)[t]
+const englishTasks=['看英文，选中文意思','看中文，选英文单词','根据中文，选词填空']
+const contextClues={
+ hand:'Raise your hand. 老师请你举起身体的哪个部位？',
+ mouth:'Open your mouth. 牙医检查牙齿时，请你张开什么？',
+ listen:'Listen to the song. 想想用耳朵做什么。',
+ say:'Say hello. 打招呼时，我们开口做什么？',
+ dog:'My dog says “Woof!” 哪种动物会汪汪叫？',
+ cat:'My cat says “Meow!” 哪种动物会喵喵叫？',
+ fish:'The fish can swim. 它会游泳，用鳃呼吸。',
+ bird:'The bird can fly. 它有羽毛和翅膀。',
+ tree:'The tree is tall. 它有高高的主干和许多枝叶。',
+ flower:'The flower is pink. 蜜蜂常来这里采蜜。',
+ grass:'Cows eat grass. 牛低头在地上吃什么？',
+ water:'Drink some water. 渴了可以喝什么？',
+ one:'I have one nose. 数数你有几个鼻子。',
+ two:'I have two eyes. 数数你有几只眼睛。',
+ three:'A triangle has three sides. 数数三角形的边。',
+ four:'A cat has four legs. 数数小猫有几条腿。',
+ five:'I have five fingers on one hand. 数数一只手的手指。',
+ six:'An ant has six legs. 数数蚂蚁有几条腿。',
+ seven:'A week has seven days. 想想一周有几天。',
+ eight:'A spider has eight legs. 数数蜘蛛有几条腿。',
+ nine:'I see nine dots. 数一数 ●●●　●●●　●●●',
+ ten:'I have ten fingers. 数数两只手的手指。',
+ eat:'I eat an apple. 你会对苹果做什么？',
+ leg:'Stand on one leg. 站立时，身体的哪个部位支撑着你？',
+ face:'Wash your face. 早晨洗一洗，眼睛、鼻子和嘴都在这里。',
+ book:'Open the book. 它有封面和很多页。',
+ bag:'Put it in your bag. 上学时背在身上，能装文具。',
+ paper:'Draw on the paper. 想想画画时会用到什么。',
+ meat:'A tiger eats meat. 老虎平常吃什么？',
+ soup:'The soup is hot. 这是用勺子喝的热食。',
+ ball:'Kick the ball. 它是圆的，可以用脚踢。',
+ home:'Let’s go home. 放学后你通常回哪里？'
+}
+function makeEnglish(term,topic,history){
+ const k=topic||rand(1,6),u=pep[term][k-1],type=rand(0,2)
+ const fresh=items=>items.filter(x=>!history.includes(x.word))
+ const candidates=type===2?u.lines:u.words.map(([word])=>({word}))
+ const recentFree=fresh(candidates)
+ const item=pick(recentFree.length?recentFree:candidates)
+ const {word,meaning,sentence}=item
+ const zh=u.words.find(pair=>pair[0]===word)[1]
+ const ans=type===0?zh:word
+ const q=type===0?word:type===1?zh:sentence
+ const similar=u.words.filter(([w])=>w!==word)
+ const wrong=shuffle(similar).slice(0,3).map(pair=>pair[type===0?1:0])
+ const hint=type===0?contextClues[word]||'中文意思的第一个字是“'+zh[0]+'”。':'这个单词以 '+word[0]+' 开头，一共有 '+word.length+' 个字母。'
+ return {subject:1,term,k,type,q,word,meaning:meaning||'',unit:'',ans,hint,options:shuffle([...wrong,ans])}
+}
+
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)]
 const plants=[
  ['flower','向阳花',50,4,'每隔一会儿送来一道双倍阳光题。'],
@@ -328,14 +457,37 @@ const plants=[
  ['frost','冰晶芽',150,5,'发射冰晶，让僵尸走得更慢。'],
  ['berry','爆爆莓',150,1,'种下后清除周围九格内的僵尸。']
 ]
-let term=0,topic=0,errors=[],sound=true
-try{let d=JSON.parse(localStorage.getItem('mathGarden3-v2')||'{}');if(topics[d.term]?.[d.topic]){term=d.term;topic=d.topic}
-if(Array.isArray(d.errors))errors=d.errors.filter(a=>a&&typeof a.q==='string'&&a.options?.includes?.(a.ans)).slice(0,80)
-sound=d.sound!==false}catch{}
-function save(){try{localStorage.setItem('mathGarden3-v2',JSON.stringify({term,topic,errors,sound}))}catch{}}
+let subject=0,term=0,topic=0,errors=[],sound=true
+const validItem=(s,t,k)=>[0,1].includes(s)&&[0,1].includes(t)&&Number.isInteger(k)&&!!catalog(s,t)[k]
+try{
+ const d=JSON.parse(localStorage.getItem('mathGarden3-v2')||'{}')
+ if(validItem(d.subject??0,d.term,d.topic)){subject=d.subject??0;term=d.term;topic=d.topic}
+ if(Array.isArray(d.errors))errors=d.errors.filter(a=>a&&validItem(a.subject??0,a.term,a.k)&&a.k>0&&typeof a.q==='string'&&Array.isArray(a.options)&&a.options.length===4&&a.options.includes(a.ans)&&(!a.subject||[0,1,2].includes(a.type))).map(a=>({...a,subject:a.subject??0})).slice(0,80)
+ sound=d.sound!==false
+}catch{}
+function save(){try{localStorage.setItem('mathGarden3-v2',JSON.stringify({subject,term,topic,errors,sound}))}catch{}}
 const html=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const math=s=>html(s).replace(/(\d+)\/(\d+)/g,'<span class="frac"><span>$1</span><span>$2</span></span>').replace('|','<br>')
 const grade=t=>'三年级'+(t?'下':'上')+'册'
+function currentBook(){
+ const [name,label]=catalog(subject,term)[topic]
+ return courseNames[subject]+' · '+grade(term)+' · '+(subject&&topic?label+' ':'')+name
+}
+function questionBook(a){
+ const s=a.subject||0
+ return courseNames[s]+' · '+grade(a.term)+' · '+(s?'Unit '+a.k+' '+pep[a.term][a.k-1].name:topics[a.term][a.k][0])
+}
+function promptText(a){
+ if(!a.subject)return math(a.q)+' = ? '+html(a.unit)
+ return html(a.q)+(a.meaning?'<span class="translation">'+html(a.meaning)+'</span>':'')
+}
+function renderQuestion(a,choices,value,review){
+ const english=a.subject===1
+ const task=english?'<span class="language">'+englishTasks[a.type]+'</span>':''
+ const kind=english?'word'+(a.type===2?' sentence':''):(a.q.includes('|')?'long':'')
+ const buttons=choices.map((c,i)=>'<button class="answer'+(english&&c.length>8?' wide':'')+'" aria-label="选项 '+(i+1)+'，'+html(c)+'">'+(english?html(c):math(c))+'</button>').join('')
+ return '<div class="reward">'+art('sun')+(review?'错题重练':'答对就能收集 '+value+' 阳光！')+'</div><p><small>'+questionBook(a)+'</small></p>'+task+'<div class="equation '+kind+'">'+promptText(a)+'</div><div class="cols'+(english?' english':'')+'">'+buttons+'</div><div id="result" role="status"></div><button class="skip">'+(review?'返回错题本':'先不收集，继续游戏 →')+'</button>'
+}
 let ac,musicTime=0,note=0
 function unlock(){if(!sound)return;try{if(!ac)ac=new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume()}catch{}}
 function tone(f,d=.15,v=.06,delay=0,type='sine',end=f){
@@ -367,7 +519,9 @@ $('#earn').innerHTML=art('sun')+'答题赚阳光'
 function hud(){
  $('#sound').innerHTML=icon(sound?'sound':'mute')
  $('#sound').ariaLabel=sound?'关闭声音':'打开声音'
- $('#topic').innerHTML=icon('book')+grade(term)+' · '+topics[term][topic][0]+icon('down')
+ $('#logo b').textContent=subject?'英语':'口算'
+ $('#topic').innerHTML=icon('book')+'<span class="chooseText">选教材</span>'+currentBook()+icon('down')
+ $('#topic').title='选择教材 · '+currentBook()
  $('#wallet b').textContent=game.cash
  $('#score').textContent=game.ok;$('#streak').textContent=game.streak
  $('#mistakes').innerHTML=icon('note')+'错题本 <b>'+errors.length+'</b>'
@@ -512,12 +666,12 @@ function ask(drop=null,review=null){
  if(!review&&modal)return
  sel=-1;hud()
  let a=review
- if(!a){for(let i=0;i<12;i++){a=makeQ(term,topic||(!game.history.length?1:0),game.ok>=4);if(!game.history.includes(a.q))break}
- game.history.push(a.q);if(game.history.length>9)game.history.shift()}
+ if(!a){for(let i=0;i<12;i++){a=subject?makeEnglish(term,topic,game.history):makeQ(term,topic||(!game.history.length?1:0),game.ok>=4);if(!game.history.includes(a.word||a.q))break}
+ game.history.push(a.word||a.q);if(game.history.length>9)game.history.shift()}
  let value=drop?.value||settings.reward
  activeQ={...a,review,drop,value,wrong:false,t0:performance.now()};quizLock=false;let choices=shuffle(a.options)
  const back=review?notebook:dismiss
- show('quiz','<div class="reward">'+art('sun')+(review?'错题重练':'答对就能收集 '+value+' 阳光！')+'</div><p><small>'+grade(a.term)+' · '+topics[a.term][a.k][0]+'</small></p><div class="equation '+(a.q.includes('|')?'long':'')+'">'+math(a.q)+' = ? '+html(a.unit)+'</div><div class="cols">'+choices.map((c,i)=>'<button class="answer" aria-label="选项 '+(i+1)+'，'+html(c)+'">'+math(c)+'</button>').join('')+'</div><div id="result" role="status"></div><button class="skip">'+(review?'返回错题本':'先不收集，继续游戏 →')+'</button>',null)
+ show('quiz',renderQuestion(a,choices,value,review),null)
  closeAction=back;$('.skip').onclick=back
  $$('.answer').forEach((el,i)=>el.onclick=()=>answer(choices[i],el))
  tone(660,.15,.04)
@@ -528,8 +682,8 @@ function answer(c,el){
  if(c!==a.ans){
   el.disabled=true;el.classList.add('bad');tone(290,.28,.06,0,'sine',180)
   if(!a.wrong&&!a.review){
-    game.streak=0;errors=errors.filter(x=>x.q!==a.q||x.unit!==a.unit)
-    let {q,term,k,unit,hint,ans,options}=a;errors.unshift({q,term,k,unit,hint,ans,options});errors=errors.slice(0,80);save();hud()
+    game.streak=0;errors=errors.filter(x=>x.q!==a.q||x.unit!==a.unit||(x.subject||0)!==(a.subject||0))
+    let {q,term,k,unit,hint,ans,options,subject=0,type,meaning,word}=a;errors.unshift({q,term,k,unit,hint,ans,options,subject,type,meaning,word});errors=errors.slice(0,80);save();hud()
   }
   a.wrong=true;$('#result').textContent='再试试！'+a.hint;return
  }
@@ -553,17 +707,27 @@ function answer(c,el){
 }
 function notebook(){
  activeQ=null;quizLock=false
- show('notes','<h2>错题本 · '+errors.length+'</h2>'+(errors.length?'<p>再练一次，独立答对就能移出错题本。</p><div class="list">'+errors.map((a,i)=>'<div><small>'+grade(a.term)+' · '+topics[a.term][a.k][0]+'</small><b>'+math(a.q)+' = ? '+html(a.unit)+'</b><button class="retry" data-i="'+i+'">重练</button></div>').join('')+'</div><button class="primary" id="retry">从第一题开始</button>':'<p>这里还没有错题。第一次答错的题会自动记在这里。</p>')+'<p><small>只在当前浏览器保存最近 80 道错题</small></p>',game.over?summary:dismiss)
+ show('notes','<h2>错题本 · '+errors.length+'</h2>'+(errors.length?'<p>再练一次，独立答对就能移出错题本。</p><div class="list">'+errors.map((a,i)=>'<div><small>'+questionBook(a)+'</small><b>'+promptText(a)+'</b><button class="retry" data-i="'+i+'">重练</button></div>').join('')+'</div><button class="primary" id="retry">从第一题开始</button>':'<p>这里还没有错题。第一次答错的题会自动记在这里。</p>')+'<p><small>只在当前浏览器保存最近 80 道错题</small></p>',game.over?summary:dismiss)
  $$('.retry').forEach(b=>b.onclick=()=>ask(null,errors[+b.dataset.i]))
  if($('#retry'))$('#retry').onclick=()=>ask(null,errors[0])
 }
-function choose(t=term){
- show('settings','<h2>选择练习内容</h2><p>人教版数学 · 三年级</p><div class="row">'+[0,1].map(x=>'<button class="term '+(t===x?'on':'')+'">'+(x?'下册':'上册')+'</button>').join('')+'</div><div class="options">'+topics[t].map(([name,u],i)=>'<button class="opt '+(t===term&&topic===i?'on':'')+'">'+name+'<small>'+u+(t===term&&topic===i?' ✓':'')+'</small></button>').join('')+'</div><small>选好题型后，下一道题就会切换。战局保留。</small>',game.over?summary:dismiss)
- $$('.term').forEach((b,i)=>b.onclick=()=>choose(i))
- $$('.opt').forEach((b,i)=>b.onclick=()=>{term=t;topic=i;save();hud();if(game.over)summary();else dismiss();say(grade(t)+' · '+topics[t][i][0])})
+function choose(t=term,s=subject){
+ const pickTab=(items,cls,current)=>'<div class="row">'+items.map((name,i)=>'<button aria-pressed="'+(current===i)+'" class="'+cls+(current===i?' on':'')+'">'+name+'</button>').join('')+'</div>'
+ const list=catalog(s,t).map(([title,label],i)=>{
+  const selected=s===subject&&term===t&&topic===i
+  return '<button class="opt'+(selected?' on':'')+'" aria-pressed="'+selected+'"><b class="'+(selected?'current':'')+'">'+title+'</b><small>'+label+'</small></button>'
+ }).join('')
+ show('settings','<div class="books"><h2>选择教材</h2>'+pickTab(['人教版数学','人教 PEP 英语'],'subject',s)+pickTab(['三年级上册','三年级下册'],'term',t)+'<div class="bookGrid">'+list+'</div><small>点选综合练习或单元，下一题生效，战局保留。</small></div>',game.over?summary:dismiss)
+ $$('.subject').forEach((b,i)=>b.onclick=()=>choose(t,i))
+ $$('.term').forEach((b,i)=>b.onclick=()=>choose(i,s))
+ $$('.opt').forEach((b,i)=>b.onclick=()=>{
+  subject=s;term=t;topic=i;save();hud()
+  if(game.over)summary();else dismiss()
+  say(currentBook())
+ })
 }
 function help(){
- show('help','<h2>守住你的花园</h2><p>点阳光，选出正确答案，收集 25 阳光。<br>选一张植物卡，再点空格种下。<br>每行的小车能救场一次，守住三波就赢了！</p>'+plants.map(([k,n,,,d])=>'<div class="guide">'+art(k)+'<b>'+n+'</b>'+d+'</div>').join('')+'<p><small>铲子可移除植物，不返还阳光。<br>空格答题，数字 1–4 选答案，Esc 暂停或返回。</small></p><button id="got" class="primary">知道了</button>')
+ show('help','<h2>守住你的花园</h2><p>点顶部「选教材」切换数学和英语。<br>点阳光，选出正确答案，收集 25 阳光。<br>选一张植物卡，再点空格种下。<br>每行的小车能救场一次，守住三波就赢了！</p>'+plants.map(([k,n,,,d])=>'<div class="guide">'+art(k)+'<b>'+n+'</b>'+d+'</div>').join('')+'<p><small>铲子可移除植物，不返还阳光。<br>空格答题，数字 1–4 选答案，Esc 暂停或返回。</small></p><button id="got" class="primary">知道了</button>')
  $('#got').onclick=dismiss
 }
 function pause(){
@@ -576,7 +740,7 @@ function finish(win){
 }
 function summary(){
  const g=game
- show('end','<h2>'+(g.over==='win'?'守住花园啦！':'再试一次吧！')+'</h2><p>击退 '+g.kills+' / 22 个僵尸　答对 '+g.ok+' 题</p><p>首次答对 '+g.first+' / '+g.total+' 题　最高连对 '+g.best+' 题</p><p>'+(g.total?'首次作答平均用时 '+(g.duration/g.total/1000).toFixed(1)+' 秒':'点阳光答题，种更多植物保护花园。')+'</p><div class="row"><button id="see">错题本</button><button id="again" class="primary">再来一局</button></div><button class="skip" id="change">'+grade(term)+' · '+topics[term][topic][0]+'　切换</button>',null)
+ show('end','<h2>'+(g.over==='win'?'守住花园啦！':'再试一次吧！')+'</h2><p>击退 '+g.kills+' / 22 个僵尸　答对 '+g.ok+' 题</p><p>首次答对 '+g.first+' / '+g.total+' 题　最高连对 '+g.best+' 题</p><p>'+(g.total?'首次作答平均用时 '+(g.duration/g.total/1000).toFixed(1)+' 秒':'点阳光答题，种更多植物保护花园。')+'</p><div class="row"><button id="see">错题本</button><button id="again" class="primary">再来一局</button></div><button class="skip" id="change">'+currentBook()+'　切换</button>',null)
  $('#again').onclick=reset;$('#see').onclick=notebook;$('#change').onclick=()=>choose()
 }
 $('#topic').onclick=()=>choose();$('#pause').onclick=pause;$('#help').onclick=help
